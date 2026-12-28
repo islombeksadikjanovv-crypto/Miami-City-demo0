@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Miami Streets</title>
+<meta name="claude:search" content="Mayami uslubidagi ochiq shaharda 3D haydash oʻyini: 25 mashina, sohil, kun, quyosh botishi va tun, garaj, GPS va piyoda yurish. An open-world Miami driving game.">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="h" id="info"></div><div class="h" id="msg"></div><div class="h" id="prompt" style="left:0;right:0;bottom:22%;text-align:center;font-size:22px;white-space:pre-line"></div><div id="load" style="display:none;position:fixed;inset:0;z-index:9;align-items:center;justify-content:center;background:#14082b;font:italic 800 34px sans-serif">Miami yuklanmoqda…</div><div class="h" id="gps"></div>
+<div id="pz" style="display:none;position:fixed;inset:0;z-index:5;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#090616cc;font-size:20px"><h1>Pauza</h1><button id="pc">Davom etish</button><button id="pr">Qaytadan boshlash (Restart)</button><button id="ph">Giperkar garaj (3 ta)</button><button id="pm">Asosiy menyu (Main Menu)</button></div>
+<canvas class="h" id="map" width="480" height="480"></canvas>
+<div class="h" id="spd"><div id="v">0</div><div id="g"></div><div id="bar"><div id="nos"></div></div></div>
+<div class="h" id="mm"><h1>MIAMI<br>STREETS</h1><div></div><section id="sub"></section></div>
+<div class="h" id="hg" style="display:none;left:0;right:0;bottom:12px;text-align:center"></div><div class="h" id="gar"><button id="back">← Bosh menyu</button><h1>Miami Streets</h1><p id="cash"></p><div class="r" id="tabs"></div>
+<div id="t0"><div class="r" id="modes"></div></div><div id="t1"><select id="cars"></select> <button id="buy"></button><div id="opts"></div><p id="stat"></p><button id="salon">Salonni koʻrish</button></div><div id="t2"></div>
+<button id="go">Davom etish</button>
+<p>WASD yoki strelkalar: boshqaruv. Space: qoʻl tormozi (drift). Shift: nitro. C: kamera. R: yoʻlga qaytish. E yoki Enter: mashinadan tushish yoki chiqish. G: giperkar garaj. M: katta xarita (bosib manzil tanlang). + va −: zoom. F: joydan foydalanish. Esc: pauza (Q: menyu). N: ovoz.</p></div>
+<script src="errors.js"></script>
+<script src="three.min.js"></script>
+<script src="Reflector.js"></script>
+<script src="game.js"></script></body></html>

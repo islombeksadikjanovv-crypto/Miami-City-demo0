@@ -1,0 +1,1 @@
+addEventListener('error',e=>{if(!e.message)return;const d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;background:#b00020;color:#fff;padding:8px;font:14px monospace';d.textContent='Xato: '+e.message+' (qator '+e.lineno+')';document.body.append(d)},{once:true})

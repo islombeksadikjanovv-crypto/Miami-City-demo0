@@ -1,0 +1,16 @@
+
+html,body{margin:0;height:100%;overflow:hidden;background:#090616;color:#fff;font:400 14px "Exo 2",system-ui,sans-serif}
+canvas{display:block}.h{position:fixed;text-shadow:0 0 8px #000}
+#spd{right:22px;bottom:calc(18px + env(safe-area-inset-bottom));text-align:right}
+#v,h1,#msg{font:italic 800 70px/1 "Exo 2",sans-serif}
+#bar{width:200px;height:8px;background:#fff2;margin-left:auto}#nos{height:100%;background:#00e5ff}
+#map{left:18px;bottom:calc(18px + env(safe-area-inset-bottom));background:#120b28cc}
+#map{width:160px;height:160px}#map.big{width:80vmin;height:80vmin;left:calc(50% - 40vmin);bottom:10vmin}#info{max-width:300px;left:18px;top:calc(14px + env(safe-area-inset-top));font-size:18px;white-space:pre-line}
+#gps{left:0;right:0;top:10px;text-align:center;font-size:20px;color:#39ff6a;pointer-events:none}#map.big{z-index:3;cursor:crosshair}#mm{inset:0 auto 0 0;width:min(340px,100%);box-sizing:border-box;padding:28px;overflow:auto;background:linear-gradient(90deg,#14082be6,#14082b88);text-shadow:0 0 12px #ff3ea5}
+#mm div button{display:block;width:100%;text-align:left;font:italic 800 18px "Exo 2",sans-serif;background:#ffffff0d;border-left:3px solid #b84dff;margin:6px 0;transition:.2s}#mm div button:hover{background:#ff3ea555;transform:translateX(8px)}#msg{font-size:44px!important;left:0;right:0;top:22%;text-align:center;color:#ff3ea5}
+#gar{left:0;top:0;bottom:0;width:min(360px,100%);box-sizing:border-box;padding:24px;overflow:auto;background:#120b28e8}
+h1{font-size:42px;margin:0 0 12px}
+.r{margin:12px 0}.r span{display:block;margin-bottom:5px}
+select{font:inherit;padding:6px}button{font:inherit;color:#fff;background:#ffffff14;border:2px solid transparent;padding:6px 11px;margin:0 4px 4px 0;cursor:pointer}
+button.on{border-color:#00e5ff}button:focus-visible{outline:2px solid #fff}
+#go{font:italic 800 22px "Exo 2",sans-serif;background:#ff3ea5;padding:10px 26px}
